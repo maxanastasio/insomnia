@@ -163,7 +163,7 @@
     "uuid": "^3.0.0",
     "vkbeautify": "^0.99.1",
     "whatwg-fetch": "^2.0.1",
-    "yaml": "^1.5.0",
+    "yaml": "^1.10.3",
     "zprint-clj": "0.2.0"
   },
   "devDependencies": {
